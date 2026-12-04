@@ -1,0 +1,140 @@
+:root {
+  --bg-blush: #fff6f9;
+  --bg-card: #ffffff;
+  --bg-form: #fdf4ff;
+  --bg-pill: #eefaf4;
+  --text-berry: #4a3540;
+  --text-soft: #7a5c6b;
+  --border-candy: #f7cad8;
+  --border-lavender: #e5d4f7;
+  --accent-pink: #ff8fab;
+  --accent-pink-hover: #fb6f92;
+  --accent-mint: #7ec4a7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-blush);
+  background-image: radial-gradient(#ffd6e5 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--text-berry);
+  font-family: "Nunito", "Quicksand", "Trebuchet MS", system-ui, sans-serif;
+}
+
+#root {
+  max-width: 680px;
+  margin: 32px auto;
+  padding: 24px 28px;
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-candy);
+  border-radius: 24px;
+  box-shadow: 0 10px 28px rgba(255, 143, 171, 0.14);
+}
+
+h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #d65a7c;
+  letter-spacing: 0.3px;
+}
+
+h2 {
+  margin: 22px 0 12px;
+  font-size: 1.15rem;
+  color: var(--text-soft);
+}
+
+/* AddTask Form Controls */
+input[type="text"],
+select {
+  padding: 10px 14px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  background-color: var(--bg-form);
+  color: var(--text-berry);
+  border: 2px solid var(--border-lavender);
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: var(--accent-pink);
+  box-shadow: 0 0 0 3px rgba(255, 143, 171, 0.22);
+}
+
+button {
+  padding: 10px 18px;
+  background-color: var(--accent-pink);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #e06d8b;
+  transition:
+    transform 0.12s ease,
+    background-color 0.15s ease;
+}
+
+button:hover {
+  background-color: var(--accent-pink-hover);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #e06d8b;
+}
+
+/* Task List & Cards */
+.task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  background-color: #fffafd;
+  border: 2px solid var(--border-candy);
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(229, 212, 247, 0.25);
+  cursor: pointer;
+}
+
+.task h3 {
+  flex: 1 1 100%;
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-berry);
+}
+
+.task p {
+  margin: 0;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background-color: var(--bg-form);
+  color: var(--text-soft);
+  border: 1px solid var(--border-lavender);
+}
+
+.task p:last-child {
+  background-color: var(--bg-pill);
+  color: #2f7a5d;
+  border-color: #bce6d4;
+}

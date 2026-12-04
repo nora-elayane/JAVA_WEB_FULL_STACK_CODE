@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/02_MODULE_JAVA/02_MODULE_JAVA.iml" filepath="$PROJECT_DIR$/02_MODULE_JAVA/02_MODULE_JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JAVA_WEB_FULL_STACK_CODE.iml" filepath="$PROJECT_DIR$/JAVA_WEB_FULL_STACK_CODE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_MODULE_JAVA/s1_exercices/s1_exercices.iml" filepath="$PROJECT_DIR$/02_MODULE_JAVA/s1_exercices/s1_exercices.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_MODULE_JAVA/s2_exercices/s2_exercices.iml" filepath="$PROJECT_DIR$/02_MODULE_JAVA/s2_exercices/s2_exercices.iml" />
+      <module fileurl="file://$PROJECT_DIR$/02_MODULE_JAVA/s3_exercices/s3_exercices.iml" filepath="$PROJECT_DIR$/02_MODULE_JAVA/s3_exercices/s3_exercices.iml" />
+    </modules>
+  </component>
+</project>
