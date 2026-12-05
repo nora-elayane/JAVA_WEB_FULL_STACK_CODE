@@ -1,0 +1,15 @@
+Une classe peut-elle étendre deux classes ? implémenter deux interfaces ?
+Quelle est la différence entre surcharge et redéfinition ?
+Une classe abstraite doit-elle obligatoirement être héritée pour produire des objets ?
+Citez une exception vérifiée et une exception non vérifiée.
+Le bloc finally s'exécute-t-il si aucune exception n'est levée ?
+Que signifie <T extends Media> ?
+
+1- non une classe peut etendre une seule classe , et il peut implementer deux interfaces .
+2-surcharge se fait dans la meme classe lorsque en ajoute dautre methode avec meme nom de methode deja existe mais avec des paramettres differants
+alors que la redifinition se fait lorsque en etondre d'une autre casse et en redefinie la meme methode dans le parent avec des instructions differant mais la signiature est la meme
+
+3-oui
+4-ArithmetiqueException / InvalidAge
+5-non le bloc finally s'execute dans tout les cas  .
+6-le type T doit etre un enfant de media .
