@@ -1,0 +1,17 @@
+Partie théorique (6 points) :
+
+1-Quelle interface accepte les doublons et conserve un ordre : List ou Set ?
+2-Map hérite-t-elle de Collection ?
+3-Quand préférer LinkedList à ArrayList ?
+4-Que fait put si la clé existe déjà ?
+5-Citez une opération intermédiaire et une opération terminale d'un Stream.
+6-Pourquoi écrire List<Integer> et non List<int> ?
+
+
+1- List
+2-Non
+3-lorsque l'ordre est important et en veux ajouter a la fin ou au debut
+4-il modifie la valeur de ce cle
+5-intermediair : filter
+terminal : reduce
+6-parceque les collections accept justement les types de reference
