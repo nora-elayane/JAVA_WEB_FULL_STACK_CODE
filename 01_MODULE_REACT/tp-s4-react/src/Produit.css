@@ -1,0 +1,14 @@
+li {
+  list-style: none;
+}
+.barre {
+  text-decoration: line-through;
+}
+
+.promo {
+  color: green;
+}
+
+.repture {
+  color: red;
+}

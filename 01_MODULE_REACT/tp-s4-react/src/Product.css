@@ -1,0 +1,31 @@
+.card {
+  border: 1px solid gray;
+  box-shadow: 1px 3px 1px gray;
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+h4 {
+  color: rgb(0, 62, 116);
+}
+
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  color: red;
+  font-weight: bold;
+}
+
+button {
+  padding: 6px;
+  background-color: rgb(60, 177, 255);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+}
+h3 {
+  color: rgb(0, 62, 116);
+}
