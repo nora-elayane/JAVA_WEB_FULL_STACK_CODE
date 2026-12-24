@@ -14,5 +14,6 @@ import AppEx12 from "./ex12_form/AppEx12.jsx";
 import AppEx13 from "./ex13DeleteModify/AppEx13.jsx";
 import AppEx11 from "./ex11_useposts/AppEx11.jsx";
 import { AppEx12_1 } from "./ex12_usefetch/AppEx12_1.jsx";
+import AppEx14 from "./ex14_annuaire/AppEx14.jsx";
 
-createRoot(document.getElementById("root")).render(<AppEx12_1 />);
+createRoot(document.getElementById("root")).render(<AppEx14 />);
